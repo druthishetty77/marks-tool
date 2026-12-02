@@ -4,3 +4,4 @@ laboratory project for project management (with git),1BCSL307A
 ##usage
   cp.env.example.env
   python3 app.py
+git commit -m"correct the project title in README"
